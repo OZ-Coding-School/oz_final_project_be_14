@@ -7,3 +7,9 @@
 [submodule "team3"]
 	path = team3
 	url = https://github.com/Near-0-5/backend.git
+[submodule "team4_api"]
+	path = team4_api
+	url = https://github.com/mysmallkitty/kitty-api.git
+[submodule "team4_client"]
+	path = team4_client
+	url = https://github.com/mysmallkitty/my-little-kitty.git
